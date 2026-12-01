@@ -1,0 +1,11 @@
+# HarmonyOS build/caches
+.hvigor/
+.hvigor_home/
+.npm-cache/
+.idea/
+build/
+oh_modules/
+*.hap
+*.hsp
+oh-package-lock.json5
+local.properties
