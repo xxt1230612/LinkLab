@@ -70,7 +70,7 @@ docs/软件需求说明书.md                     需求、接口、数据、验
 
 ## GitHub
 
-仓库地址与本人账号在提交学习通时填写。当前目录可直接作为仓库根目录推送：
+GitHub 账号：`xxt1230612`；仓库地址：`https://github.com/xxt1230612/LinkLab`（需在 GitHub 创建空仓库后推送）。当前目录可直接作为仓库根目录推送：
 
 ```bash
 git init
@@ -81,4 +81,4 @@ git remote add origin <你的仓库地址>
 git push -u origin main
 ```
 
-> 注意：报告与学习通答案必须填写有效 GitHub 仓库链接和本人 GitHub 账号；缺少任一项按 0 分处理。
+> 注意：远程仓库创建后运行 `push-to-github.ps1`；报告与学习通答案必须填写同一链接与账号，缺少任一项按 0 分处理。

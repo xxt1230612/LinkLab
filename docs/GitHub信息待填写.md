@@ -2,8 +2,8 @@
 
 评分标准：学习通答案处必须同时填写有效 GitHub 仓库链接和本人 GitHub 账号；缺少任意一项，整个期末大作业计 0 分。Word/纸质报告不能替代仓库核查。
 
-- GitHub 仓库链接：`【待填写】`
-- 本人 GitHub 账号：`【待填写】`
+- GitHub 仓库链接：`https://github.com/xxt1230612/LinkLab`
+- 本人 GitHub 账号：`xxt1230612`
 
 ## 提交步骤
 
@@ -17,7 +17,7 @@
 - `5584f6f` chore: 清理模板残留文件
 - `d8cd5c4` docs: 回填真实 commit 记录与最终报告
 
-远程仓库待创建，创建后执行：
+远程仓库尚未创建（账号当前 0 个公开仓库）。请在 GitHub 新建空仓库 `LinkLab` 后执行：
 
 ```bash
 cd LinkLab
