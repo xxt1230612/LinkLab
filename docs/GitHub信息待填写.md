@@ -17,7 +17,7 @@
 - `5584f6f` chore: 清理模板残留文件
 - `d8cd5c4` docs: 回填真实 commit 记录与最终报告
 
-远程仓库尚未创建（账号当前 0 个公开仓库）。请在 GitHub 新建空仓库 `LinkLab` 后执行：
+远程仓库已创建并推送：https://github.com/xxt1230612/LinkLab （master）。后续更新执行：
 
 ```bash
 cd LinkLab
