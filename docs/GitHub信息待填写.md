@@ -7,19 +7,25 @@
 
 ## 提交步骤
 
-当前开发机未安装 Git，需在装有 Git 的电脑上执行：
+本地 Git 仓库已创建（`master` 分支，已含真实提交历史）：
+
+- `02d2593` chore: 初始化 LinkLab 工程与数据模型
+- `b5ef470` feat: 实现规则引擎与优先级冲突裁决
+- `3b40871` feat: RDB 持久化、默认规则与执行日志
+- `a3247ea` feat: 控制台、规则编辑与执行日志页面
+- `ac7e1b4` test: 12 条 Hypium 用例、需求文档与运行录屏
+- `5584f6f` chore: 清理模板残留文件
+- `d8cd5c4` docs: 回填真实 commit 记录与最终报告
+
+远程仓库待创建，创建后执行：
 
 ```bash
 cd LinkLab
-git init
-git add .
-git commit -m "feat: LinkLab smart dorm automation"
-git branch -M main
 git remote add origin <你的仓库地址>
-git push -u origin main
+git push -u origin master
 ```
 
-建议按报告 4.3 的五个提交说明分批提交，提交后把真实 commit hash 回填到报告表 4.1，并同步修改报告 1.1 的两处 GitHub 信息。
+推送后把仓库链接与 GitHub 账号填入报告 1.1，并同步更新学习通答案。
 
 ## 检查
 
